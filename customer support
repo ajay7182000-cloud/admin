@@ -1,0 +1,33 @@
+VER: 2.26.4(26040391)
+PERMISSION: APP
+ABI: arm64-v8a
+MODEL: 22087RA4DI
+SDK: 31
+RELEASE: 12
+TARGET_SDK: 30
+---StackTrace---
+java.io.IOException: Unable to create link '/storage/emulated/0/customersupport.apk' to '/storage/emulated/0/customersupport-link.apk': Permission denied
+	at l.᩹ۛ֫.ۨ(D18E:105)
+	at l.ܰۛ֫.ۨ(2181:1739)
+	at l.ܰۛ֫.ۨ(2181:1037)
+	at l.ܺۛ֫.ۨ(999D:30)
+	at l.ۗ᩶֫.ۚ(318F:226)
+	at l.ۗۨۘ.onClick(O95B:147)
+	at android.view.View.performClick(View.java:7756)
+	at android.view.View.performClickInternal(View.java:7729)
+	at android.view.View.access$3700(View.java:860)
+	at android.view.View$PerformClick.run(View.java:29318)
+	at android.os.Handler.handleCallback(Handler.java:938)
+	at android.os.Handler.dispatchMessage(Handler.java:99)
+	at android.os.Looper.loopOnce(Looper.java:210)
+	at android.os.Looper.loop(Looper.java:299)
+	at android.app.ActivityThread.main(ActivityThread.java:8298)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:576)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1073)
+Caused by: java.io.IOException: Unable to create link '/storage/emulated/0/customersupport.apk' to '/storage/emulated/0/customersupport-link.apk': Permission denied
+	at l.ܰۛ֫.᩸(2181:1484)
+	at l.ܰۛ֫.᩸(2181:1048)
+	at l.ۤۤ֫.call(818B:0)
+	at l.ܰۛ֫.ۨ(2181:1622)
+	... 16 more
